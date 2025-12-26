@@ -1,0 +1,115 @@
+# depslib dependency file v1.0
+1766564425 source:c:\dis_lab5\dis_lab5\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"slae.h"
+	"simple_iterations.h"
+	"seidel.h"
+	"errors.h"
+	"solve.h"
+	"memory.h"
+	"run_programm.h"
+
+1766563517 c:\dis_lab5\dis_lab5\general.h
+
+1766563562 c:\dis_lab5\dis_lab5\slae.h
+	"errors.h"
+
+1766564414 source:c:\dis_lab5\dis_lab5\slae.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"slae.h"
+	"simple_iterations.h"
+	"seidel.h"
+	"errors.h"
+	"memory.h"
+
+1766564117 source:c:\dis_lab5\dis_lab5\general.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"errors.h"
+	"memory.h"
+
+1766563517 source:c:\dis_lab5\dis_lab5\simple_iterations.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"slae.h"
+	"simple_iterations.h"
+	"errors.h"
+
+1766560206 c:\dis_lab5\dis_lab5\simple_iterations.h
+
+1766560649 c:\dis_lab5\dis_lab5\seidel.h
+
+1766563517 source:c:\dis_lab5\dis_lab5\seidel.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"slae.h"
+	"seidel.h"
+	"errors.h"
+
+1766563517 c:\dis_lab5\dis_lab5\errors.h
+
+1766563813 source:c:\dis_lab5\dis_lab5\solve.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"slae.h"
+	"simple_iterations.h"
+	"seidel.h"
+	"errors.h"
+	"solve.h"
+
+1766563763 c:\dis_lab5\dis_lab5\solve.h
+
+1766564083 c:\dis_lab5\dis_lab5\memory.h
+
+1766564083 source:c:\dis_lab5\dis_lab5\memory.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"errors.h"
+	"memory.h"
+
+1766564414 c:\dis_lab5\dis_lab5\run_programm.h
+
+1766564430 source:c:\dis_lab5\dis_lab5\run_programm.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+	<locale.h>
+	"general.h"
+	"slae.h"
+	"simple_iterations.h"
+	"seidel.h"
+	"errors.h"
+	"memory.h"
+	"run_programm.h"
+
